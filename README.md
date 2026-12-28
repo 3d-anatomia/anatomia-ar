@@ -25,11 +25,30 @@
 - Хостинг: Netlify
 - Контент: Telegram-бот
 
+Backend API
+Возможности
+- GET /health - проверка состояния приложения
+- GET /api/models - получение списка анатомических моделей в формате JSON
+Запуск
+1. cd backend    #перейти в папку
+2. python3 -m venv venv     #создать окружение
+3. source venv/bin/activate   #активировать окружение
+4. pip install -r requirements.txt   
+5. uvicorn app:app --reload   #запустить приложение
+Swagger 
+http://127.0.0.1:8000/docs
+
 Структура проекта
 ar-anatomy/
 ├── index.html          # Страница с 3D-моделями
 ├── home.html           # Главная страница
 └── mods/               # 3D-модели (.glb)
+├── backend/
+│   ├── app.py
+│   ├── main.py
+│   ├── models.json
+│   └── requirements.txt
+└── README.md
 
 Быстрый старт
 1. Открыть сайт
